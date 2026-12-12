@@ -1,48 +1,46 @@
-<a href="https://handshakelab.cc"><img src="assets/header.svg" width="100%" alt="Handshake Lab. Independent security research. I break software on purpose. Then I tell the people who can fix it."></a>
+<a href="https://handshakelab.cc"><img src="assets/header.svg" width="100%" alt="Handshake Lab. Independent security research."></a>
 
-<p align="center">
-  <a href="https://handshakelab.cc/research/"><code>./research</code></a>&nbsp;&nbsp;
-  <a href="https://handshakelab.cc/#work"><code>./work</code></a>&nbsp;&nbsp;
-  <a href="https://handshakelab.cc/#rules"><code>./rules</code></a>&nbsp;&nbsp;
-  <a href="mailto:hello@handshakelab.cc"><code>./contact</code></a>
+**Handshake Lab: I look for the places where secure connections quietly stop being secure.**
+
+<p>
+  <a href="https://handshakelab.cc"><code>./site</code></a>&nbsp;
+  <a href="https://handshakelab.cc/research/"><code>./research</code></a>&nbsp;
+  <a href="mailto:hello@handshakelab.cc"><code>./contact</code></a>&nbsp;
+  <a href="https://buymeacoffee.com/handshakelab"><code>./support</code></a>
 </p>
 
-### `$ whoami`
+### What I work on
 
-I run Handshake Lab alone. There is no name here, on purpose. The work should stand on its evidence, not on who signed it.
+- **Silent TLS and post-quantum downgrade paths in open-source mail servers.** Cases where a server or client quietly falls back to weaker key exchange or to cleartext without telling anyone.
+- **Local trust boundaries in desktop and VPN clients.** What one user or process on a machine can make another user's app do.
+- **Access-control and information-leak bugs in open-source web software.**
 
-I read the code that decides how software negotiates encryption, reproduce what I find between systems I built myself, and report it privately before anything is published.
+### How I work
 
-<img src="assets/modules.svg" width="100%" alt="Loaded modules. code_audit: reading the paths that choose a key exchange, drop TLS or fall back, until every way out is written down. lab_reproduction: sender and receiver built from source on an isolated network, with a packet capture between them. disclosure: a private report with evidence and a minimal patch, an embargo, and a write-up only after the fix is out.">
+- **Lab-only.** Every finding is reproduced on software I build and run locally. No testing against other people's or production systems.
+- **Coordinated disclosure.** Reports go to the maintainer or the vendor's programme first. Write-ups are published only after a fix ships.
+- **Claims match evidence.** A report says only what was reproduced, with logs and scripts attached, and states its own limits.
+- **AI-assisted, and disclosed as such.** Analysis is done with AI help and every report says so.
+- **No weaponised exploits.** Proofs of concept are inert and show the effect, nothing more.
 
-### `$ ls -la ~/ops`
+### Published advisories
 
-| | operation | status | what |
-|:--|:--|:--|:--|
-| `0x01` | [**post_quantum_mail_security**](https://handshakelab.cc/research/) | `in progress` | Finding the places where a mail server that should use post-quantum key exchange quietly falls back to something weaker. |
-| `0x02` | [**the_reproduction_lab**](https://handshakelab.cc/research/method/) | `active` | Mail servers and TLS libraries built from pinned source versions, wired together on a network that reaches nothing else. |
-| `0x03` | [**patches_upstream**](https://handshakelab.cc/research/disclosure/) | `ongoing` | Each confirmed issue goes to its maintainers with a small patch and the runs that show it works. The fix matters more than the finding. |
+| Advisory | Project | Severity | Summary | Fixed in |
+|:--|:--|:--|:--|:--|
+| [`GHSA-9v5r-h9fv-hh4j`](https://github.com/haraka/Haraka/security/advisories/GHSA-9v5r-h9fv-hh4j) | Haraka (npm) | Low | Outbound "TLS NO-GO" record was set by errors that are not STARTTLS failures, so one transient network fault could cause up to 7 days of cleartext delivery to a host whose TLS works (only with `disable_for_failed_hosts` enabled). Affected 2.8.20 to 3.5.4. | 3.5.5 |
 
-### `$ cat ~/research/README`
+Credited as reporter on the advisory. A CVE was requested by the maintainers and is pending.
 
-Internet scans show which mail servers fall back from post-quantum key exchange. They do not show why.
+### In progress
 
-<img src="assets/handshake.svg" width="100%" alt="Illustration of a silent downgrade. Policy: prefer X25519MLKEM768, allow x25519. The client offers both groups with an x25519 key share. The server answers with x25519, sends no HelloRetryRequest and logs nothing. Result: negotiated x25519, expected X25519MLKEM768.">
+Several more reports are under coordinated disclosure with vendors. Details follow after fixes ship.
 
-<img src="assets/rules.svg" width="100%" alt="Rules of engagement. Never touch a system I do not own or have written permission to test. Never publish a finding before the maintainer has had time to fix it. Never ship a weaponised exploit. Always reproduce it in the lab, with a packet capture, before calling it real. Always report privately first, and credit the people who fix it.">
+### Software studied
 
-### `$ git log --oneline`
+Mail servers audited for post-quantum TLS downgrade behaviour: Postfix, Exim, OpenSMTPD, Stalwart, Haraka, Dovecot. Being listed here does not imply a finding.
 
-```text
-2026-12  first target audited   write-up held until the maintainers have had time to fix it
-2026-12  lab built              isolated network, pinned builds, packet capture on every run
-```
+### Contact
 
-<a href="mailto:hello@handshakelab.cc"><img src="assets/footer.svg" width="100%" alt="Open a channel: hello@handshakelab.cc. Plain email, no forms, no tracking."></a>
+[hello@handshakelab.cc](mailto:hello@handshakelab.cc) · [handshakelab.cc](https://handshakelab.cc) · [security.txt](https://handshakelab.cc/.well-known/security.txt) · [support the lab](https://buymeacoffee.com/handshakelab)
 
-<p align="center">
-  <a href="mailto:hello@handshakelab.cc">hello@handshakelab.cc</a> ·
-  <a href="https://handshakelab.cc/.well-known/security.txt">security.txt</a> ·
-  <a href="https://handshakelab.cc">handshakelab.cc</a> ·
-  <a href="https://buymeacoffee.com/handshakelab">support the lab</a>
-</p>
+<sub>Last updated: 2026-12-12</sub>
