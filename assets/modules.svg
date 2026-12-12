@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 880 278' width='880' height='278' role='img' aria-label='Loaded modules: code_audit, lab_reproduction, disclosure.'>
+<title>Loaded modules: code_audit, lab_reproduction, disclosure.</title>
+<defs>
+<pattern id='grid' width='40' height='40' patternUnits='userSpaceOnUse'><path d='M40 0H0V40' fill='none' stroke='#5dff8f' stroke-opacity='.045'/></pattern>
+<pattern id='scan' width='4' height='4' patternUnits='userSpaceOnUse'><rect width='4' height='2' fill='#000' fill-opacity='.22'/></pattern>
+<radialGradient id='vig' cx='50%' cy='40%' r='75%'><stop offset='55%' stop-color='#000' stop-opacity='0'/><stop offset='100%' stop-color='#000' stop-opacity='.55'/></radialGradient>
+<clipPath id='r'><rect width='880' height='278' rx='14'/></clipPath>
+<filter id='soft' x='-20%' y='-50%' width='140%' height='200%'><feGaussianBlur stdDeviation='2' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;fill:#8fb89a}
+.d{fill:#4d7a5a}.f{fill:#d9f2df}.g{fill:#5dff8f}.a{fill:#ffb84d}.x{fill:#ff5d5d}.b{font-weight:700}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes on{to{opacity:1}}
+.cur{animation:blink 1.1s steps(1) infinite}
+.bl{opacity:0;animation:rise .6s ease-out forwards}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</defs>
+<g clip-path='url(#r)'>
+<rect width='880' height='278' fill='#060a07'/>
+<rect width='880' height='278' fill='url(#grid)'/>
+<rect width='880' height='38' fill='#0a100b'/><path d='M0 38.5H880' stroke='#16301d'/><circle cx='22' cy='19' r='5' fill='#ff5f56' fill-opacity='.8'/><circle cx='40' cy='19' r='5' fill='#ffbd2e' fill-opacity='.8'/><circle cx='58' cy='19' r='5' fill='#27c93f' fill-opacity='.8'/><text x='82' y='23.5' class='d'>$ lsmod</text>
+<g class='bl' style='animation-delay:0.30s'><rect x='40' y='58' width='256' height='196' rx='10' fill='#0a100b' stroke='#16301d'/>
+<path d='M41 68a9 9 0 0 1 9-9h236a9 9 0 0 1 9 9' fill='none' stroke='#5dff8f' stroke-opacity='.7' stroke-width='2'/>
+<text x='60' y='90' class='g' style='font-size:11.5px'>[loaded]</text><text x='276' y='90' text-anchor='end' class='d' style='font-size:11.5px'>01</text>
+<text x='60' y='124' class='f b' style='font-size:19px'>code_audit</text>
+<path d='M60 138.5h36' stroke='#5dff8f'/>
+<text x='60' y='164' style='font-size:12px'>Reading the paths that choose</text><text x='60' y='183' style='font-size:12px'>a key exchange, drop TLS or</text><text x='60' y='202' style='font-size:12px'>fall back, branch by branch,</text><text x='60' y='221' style='font-size:12px'>until every way out is</text><text x='60' y='240' style='font-size:12px'>written down.</text></g>
+<g class='bl' style='animation-delay:0.65s'><rect x='312' y='58' width='256' height='196' rx='10' fill='#0a100b' stroke='#16301d'/>
+<path d='M313 68a9 9 0 0 1 9-9h236a9 9 0 0 1 9 9' fill='none' stroke='#5dff8f' stroke-opacity='.7' stroke-width='2'/>
+<text x='332' y='90' class='g' style='font-size:11.5px'>[loaded]</text><text x='548' y='90' text-anchor='end' class='d' style='font-size:11.5px'>02</text>
+<text x='332' y='124' class='f b' style='font-size:19px'>lab_reproduction</text>
+<path d='M332 138.5h36' stroke='#5dff8f'/>
+<text x='332' y='164' style='font-size:12px'>Sender and receiver built from</text><text x='332' y='183' style='font-size:12px'>source on an isolated network,</text><text x='332' y='202' style='font-size:12px'>with a packet capture between</text><text x='332' y='221' style='font-size:12px'>them. A claim counts when the</text><text x='332' y='240' style='font-size:12px'>capture shows it.</text></g>
+<g class='bl' style='animation-delay:1.00s'><rect x='584' y='58' width='256' height='196' rx='10' fill='#0a100b' stroke='#16301d'/>
+<path d='M585 68a9 9 0 0 1 9-9h236a9 9 0 0 1 9 9' fill='none' stroke='#5dff8f' stroke-opacity='.7' stroke-width='2'/>
+<text x='604' y='90' class='g' style='font-size:11.5px'>[loaded]</text><text x='820' y='90' text-anchor='end' class='d' style='font-size:11.5px'>03</text>
+<text x='604' y='124' class='f b' style='font-size:19px'>disclosure</text>
+<path d='M604 138.5h36' stroke='#5dff8f'/>
+<text x='604' y='164' style='font-size:12px'>A private report with evidence</text><text x='604' y='183' style='font-size:12px'>and a minimal patch, an</text><text x='604' y='202' style='font-size:12px'>embargo, and a write-up only</text><text x='604' y='221' style='font-size:12px'>after the fix is out.</text></g>
+<rect width='880' height='278' fill='url(#scan)'/>
+<rect width='880' height='278' fill='url(#vig)'/>
+</g>
+<rect x='.5' y='.5' width='879' height='277' rx='14' fill='none' stroke='#16301d'/>
+</svg>
