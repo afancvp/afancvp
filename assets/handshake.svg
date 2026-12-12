@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 880 410' width='880' height='410' role='img' aria-label='Animated illustration of a silent TLS downgrade: the client offers X25519MLKEM768 and x25519, the server answers with x25519 and no HelloRetryRequest, so the weaker group is negotiated.'>
+<title>Animated illustration of a silent TLS downgrade: the client offers X25519MLKEM768 and x25519, the server answers with x25519 and no HelloRetryRequest, so the weaker group is negotiated.</title>
+<defs>
+<pattern id='grid' width='40' height='40' patternUnits='userSpaceOnUse'><path d='M40 0H0V40' fill='none' stroke='#5dff8f' stroke-opacity='.045'/></pattern>
+<pattern id='scan' width='4' height='4' patternUnits='userSpaceOnUse'><rect width='4' height='2' fill='#000' fill-opacity='.22'/></pattern>
+<radialGradient id='vig' cx='50%' cy='40%' r='75%'><stop offset='55%' stop-color='#000' stop-opacity='0'/><stop offset='100%' stop-color='#000' stop-opacity='.55'/></radialGradient>
+<clipPath id='r'><rect width='880' height='410' rx='14'/></clipPath>
+<filter id='soft' x='-20%' y='-50%' width='140%' height='200%'><feGaussianBlur stdDeviation='2' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;fill:#8fb89a}
+.d{fill:#4d7a5a}.f{fill:#d9f2df}.g{fill:#5dff8f}.a{fill:#ffb84d}.x{fill:#ff5d5d}.b{font-weight:700}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes on{to{opacity:1}}
+.cur{animation:blink 1.1s steps(1) infinite}
+.s{opacity:0;animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes k1{0%,5.99%{opacity:0}6%,94%{opacity:1}98%,100%{opacity:0}}@keyframes k2{0%,29.99%{opacity:0}30%,94%{opacity:1}98%,100%{opacity:0}}@keyframes k3{0%,49.99%{opacity:0}50%,94%{opacity:1}98%,100%{opacity:0}}@keyframes k4{0%,61.99%{opacity:0}62%,94%{opacity:1}98%,100%{opacity:0}}@keyframes k1b{0%,19.99%{opacity:0}20%,94%{opacity:1}98%,100%{opacity:0}}@keyframes k2b{0%,43.99%{opacity:0}44%,94%{opacity:1}98%,100%{opacity:0}}
+.s1{animation-name:k1}.s2{animation-name:k2}.s3{animation-name:k3}.s4{animation-name:k4}
+.w{stroke-dasharray:580;stroke-dashoffset:580;animation:14s linear infinite}
+.w1{animation-name:d1}.w2{animation-name:d2}
+@keyframes d1{0%,6%{stroke-dashoffset:580;opacity:1}20%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes d2{0%,30%{stroke-dashoffset:580;opacity:1}44%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+.p{opacity:0;animation:14s linear infinite}
+.p1{animation-name:m1}.p2{animation-name:m2}
+@keyframes m1{0%,5.9%{opacity:0;transform:translateX(0)}6%{opacity:1;transform:translateX(0)}20%{opacity:1;transform:translateX(580px)}21%,100%{opacity:0;transform:translateX(580px)}}
+@keyframes m2{0%,29.9%{opacity:0;transform:translateX(0)}30%{opacity:1;transform:translateX(0)}44%{opacity:1;transform:translateX(-580px)}45%,100%{opacity:0;transform:translateX(-580px)}}
+.al{animation:pulse 1s steps(2) infinite}
+</style>
+</defs>
+<g clip-path='url(#r)'>
+<rect width='880' height='410' fill='#060a07'/>
+<rect width='880' height='410' fill='url(#grid)'/>
+<rect width='880' height='38' fill='#0a100b'/><path d='M0 38.5H880' stroke='#16301d'/><circle cx='22' cy='19' r='5' fill='#ff5f56' fill-opacity='.8'/><circle cx='40' cy='19' r='5' fill='#ffbd2e' fill-opacity='.8'/><circle cx='58' cy='19' r='5' fill='#27c93f' fill-opacity='.8'/><text x='82' y='23.5' class='d'>tcpdump · illustration of a silent downgrade</text>
+<text x='40' y='70' xml:space='preserve'><tspan class='d'>policy  </tspan><tspan class='f'>prefer </tspan><tspan class='g b'>X25519MLKEM768</tspan><tspan class='f'>, allow x25519</tspan></text>
+<path d='M40 86.5H840' stroke='#16301d'/>
+<g><rect x='92' y='100' width='116' height='28' rx='5' fill='#0a100b' stroke='#5dff8f' stroke-opacity='.5'/><text x='150' y='118.5' text-anchor='middle' class='g b'>CLIENT</text>
+<rect x='672' y='100' width='116' height='28' rx='5' fill='#0a100b' stroke='#5dff8f' stroke-opacity='.5'/><text x='730' y='118.5' text-anchor='middle' class='g b'>SERVER</text>
+<path d='M150.5 128V318M730.5 128V318' stroke='#4d7a5a' stroke-dasharray='3 5'/></g>
+<text x='440' y='148' text-anchor='middle' class='s s1'><tspan class='f b'>ClientHello</tspan><tspan class='d'>  groups: </tspan><tspan class='g'>X25519MLKEM768</tspan><tspan class='d'>, </tspan>x25519</text>
+<text x='440' y='166' text-anchor='middle' class='s s1'><tspan class='d'>key_share: </tspan>x25519</text>
+<path d='M156 176H720' stroke='#5dff8f' stroke-width='1.5' class='w w1'/>
+<path d='M724 176l-10 -5v10z' fill='#5dff8f' class='s s1' style='animation-name:k1b'/>
+<circle cx='150' cy='176' r='5' fill='#5dff8f' filter='url(#soft)' class='p p1'/>
+<text x='440' y='252' text-anchor='middle' class='s s2'><tspan class='f b'>ServerHello</tspan><tspan class='d'>  key_share: </tspan><tspan class='a b'>x25519</tspan></text>
+<path d='M724 262H160' stroke='#ffb84d' stroke-width='1.5' class='w w2'/>
+<path d='M156 262l10 -5v10z' fill='#ffb84d' class='s s2' style='animation-name:k2b'/>
+<circle cx='730' cy='262' r='5' fill='#ffb84d' filter='url(#soft)' class='p p2'/>
+<text x='440' y='286' text-anchor='middle' class='s s3 a'>no HelloRetryRequest · nothing in the logs</text>
+<g class='s s4'><rect x='40' y='336' width='800' height='52' rx='8' fill='#ff5d5d' fill-opacity='.07' stroke='#ff5d5d' stroke-opacity='.55'/>
+<text x='60' y='367' xml:space='preserve'><tspan class='d'>result  </tspan><tspan class='f'>negotiated </tspan><tspan class='x b'>x25519</tspan><tspan class='d'>  (expected X25519MLKEM768)</tspan></text>
+<text x='820' y='367' text-anchor='end' class='x b al'>[ !! ] silent downgrade</text></g>
+<rect width='880' height='410' fill='url(#scan)'/>
+<rect width='880' height='410' fill='url(#vig)'/>
+</g>
+<rect x='.5' y='.5' width='879' height='409' rx='14' fill='none' stroke='#16301d'/>
+</svg>
